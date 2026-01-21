@@ -1,0 +1,11 @@
+# KiCad Temporary and Backup Files
+*.bak
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*_autosave-*
+*.tmp
+
+# Footprint Cache (Do not version control this)
+fp-info-cache
